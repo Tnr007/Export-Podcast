@@ -1,20 +1,19 @@
-# Podcast Eps 3 — RT-31K vs DT-21MK (Full 16:9 Export)
+# Podcast Eps 3 — RT-31K vs DT-21MK (Full 16:9 • v3 Smooth)
 
-Video podcast full-length hasil editing kombinasi **5 Skill Set** (`Skill_Set.pdf`) dengan format **Landscape 16:9 (`1920x1080`, 30fps)**, **camera zoom** halus ke host yang berbicara / tengah frame, **caption 100% sesuai ejaan `Podcast.Eps.3.srt`**, dan mastering audio **`-14 LUFS` + UI SFX (tanpa BGM)**.
+Video podcast full-length hasil editing **v3 Smooth (30fps)** menggunakan **Skill Set 2, 3, dan 4** (`Skill_Set.pdf`) dengan format **Landscape 16:9 (`1920x1080`, 30fps)**, **tanpa kamera zoom** (framing steady native 1080p), **data akurat sesuai naskah PDF**, **caption 100% verbatim `Podcast.Eps.3.srt`**, dan audio **`-14 LUFS` + UI SFX (tanpa BGM)**.
 
 ## File Video Final (Langsung di GitHub)
-- **Video Final**: [`Podcast_Eps_3_Full_16x9.mp4`](./Podcast_Eps_3_Full_16x9.mp4) (`1920x1080`, 16:9, H.264, 30 fps, AAC 128 kbps stereo, `-14 LUFS` + UI SFX tanpa BGM)
+- **Video Final**: [`Podcast_Eps_3_Full_16x9.mp4`](./Podcast_Eps_3_Full_16x9.mp4) (`1920x1080`, 16:9, H.264, 30 fps, ~73 MB, AAC 128 kbps stereo)
 - **Subtitle Exact SRT**: [`Podcast.Eps.3.srt`](./Podcast.Eps.3.srt)
 
-## Ringkasan Editing & 5 Skill Set yang Digunakan
-1. **`talking-head-style-rangga-1`** — Kanvas kolaboratif dot-grid Figma/FigJam (`#F8F9FA`), bounding box biru (`#0D99FF`), kursor kolaboratif (`Pije`, `Shennn`, `HRD`, `CEO`), kartu PiP hosts, serta mockup HP (`Data.Kehadiran.png`).
-2. **`hitech-motion-overlay-portrait` (adaptasi 16:9)** — Dashboard HUD *Deep Navy* (`#0B1221`), kartu info putih kontras, dan bar chart kapasitas (`RT-31K` vs `DT-21MK`) serta blueprint *Akses Kontrol Pintu & Antipassback*.
-3. **`apple-ui-morph-motion`** — Kartu minimalis terang (`#F5F5F7`) & gelap (`#0D0D0F`) dengan aksen `#007AFF` & `#34C759` untuk alur Integrasi HRIS/Payroll/API, Garansi 12 Bulan, Ketahanan Suhu `-10°C–45°C` / Kelembaban `90%`, Baterai Cadangan, dan Support/Training.
-4. **`kinetic-text-animation-library`** — Panggung *warm dark glass* (`#160B05` + oranye `#F97316`) untuk Closing CTA & ajakan share ke CEO/Owner/HRD.
-5. **`hitech-ui-motion-prompt`** — Integrasi panel glassmorphism, highlight statistik, dan UI SFX (*whoosh, pop, click, chime*) tanpa BGM.
+## Ringkasan 3 Skill Set yang Digunakan (Tanpa Skill 1 / Tanpa Zoom)
+1. **Skill 2 — `hitech-motion-overlay-portrait` (adaptasi 16:9)**:
+   - Dashboard HUD *Deep Navy* (`#0B1221`), panel kaca gelap (`#16223B`), kartu checklist putih kontras (`#F8FAFC`) yang menyala bertahap mengikuti ucapan, grafik batang naik mulus untuk kapasitas `RT-31K` vs `DT-21MK`, dan *Akses Kontrol Pintu & Antipassback*.
+2. **Skill 3 — `apple-ui-morph-motion`**:
+   - Kanvas Apple minimalis terang (`#F5F5F7`) & gelap (`#0D0D0F`), aksen `#007AFF` & `#34C759`, *Head-to-Head* `RT-31K` vs `DT-21MK`, *iMessage Chat Bubbles*, kartu kecepatan baca (**wajah 0,2 detik • sidik jari 0,5 detik**), ketahanan suhu **-10°C s/d 45°C** & kelembapan **90%**, animasi **Baterai Eksternal**, Decision Matrix 2 kolom, serta **transisi dinamis tanpa pengulangan berurutan** (*Whip Pan w/ motion blur, Push Slide, Linear Wipe, Iris Circle Reveal, Venetian Blinds*, dan *Crossfade* maks. 1×).
+3. **Skill 4 — `kinetic-text-animation-library`**:
+   - Panggung *Warm Dark Glass* (`#160B05` + `#F97316`) & *floating kinetic typography* (*Typewriter, Marker Highlight, Word Stagger, Scramble Decode, Number Count-up*) di atas footage talking-head steady (tanpa zoom).
 
-## Aset & Akurasi Konten
-- **Produk yang ditampilkan**: Hanya **`RT-31K`** (`RT-31K.png`) dan **`DT-21MK`** (`DT-21MK.mp4`, sudah *chromakey* bersih) sesuai pembahasan di podcast. Produk yang tidak disebut diabaikan.
-- **Aset pendukung**: `Desktop_.mp4`, `Cloud.mp4`, `Data.Kehadiran.png`, `website.jpg`.
-- **Caption**: 100% verbatim mengikuti ejaan & timing `Podcast.Eps.3.srt` (652 cue).
-- **Camera Zoom**: Zoom halus dinamis (*left host* Pije, *right host* Shennn, dan *center punch-in*) di seluruh segmen talking-head.
+## Akurasi Konten & Aset
+- **Hanya produk yang disebut**: `RT-31K` (`RT-31K.png`) & `DT-21MK` (`DT-21MK_clean.png`), ditambah `Data.Kehadiran.png` dan `website.jpg`.
+- **Caption**: 100% verbatim mengikuti ejaan & timing `Podcast.Eps.3.srt` (652 cue) dalam kapsul gelap *rounded*.
